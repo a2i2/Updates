@@ -14,6 +14,6 @@ Updates is a framework which automatically checks to see whether a new version o
   s.social_media_url = 'https://twitter.com/ross_w_butler'
   s.frameworks       = 'StoreKit'
   s.ios.deployment_target = '12.0'
-  s.source_files = 'Updates/Classes/**/*'
-  s.resource_bundles = { 'Updates_Privacy' => ['Example/Pods/Target\ Support\ Files/Updates/PrivacyInfo.xcprivacy'] }
+  s.source_files = 'Updates/Classes/**/*.swift'
+  s.resource_bundles = { 'Updates_Privacy' => ['Updates/Classes/PrivacyInfo.xcprivacy'] }
 end
