@@ -18,7 +18,7 @@ let package = Package(
             name: "Updates",
             dependencies: [],
             path: "Updates/Classes",
-            resources: [.copy("../../Example/Pods/Target Support Files/Updates/PrivacyInfo.xcprivacy")]
+            resources: [.copy("PrivacyInfo.xcprivacy")]
         )
     ]
 )
