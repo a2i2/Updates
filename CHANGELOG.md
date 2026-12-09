@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.4] - 2026-12-04
+### Fixed
+- The privacy manifest is now bundled when Updates is installed with Swift Package Manager. It used to sit outside the `Updates` target's directory, so SwiftPM silently dropped it; it now lives at `Updates/Classes/PrivacyInfo.xcprivacy`, which the podspec uses too.
+- Removed the empty entry from the privacy manifest's `NSPrivacyCollectedDataTypes`. Updates collects no user data, so the array is now empty.
+
 ## [2.0.2] - 2025-01-06
 ### Changed
 - Updated privacy manifest. Credit to [prakashfs](https://github.com/rwbutler/Updates/pull/32).

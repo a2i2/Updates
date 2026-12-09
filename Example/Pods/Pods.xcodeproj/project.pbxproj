@@ -84,7 +84,7 @@
 		0C12FF7AECF0C6A74E4B3874749F9873 /* ConfigurationResult.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ConfigurationResult.swift; sourceTree = "<group>"; };
 		0D29200D21C29DD56A689D8C5A959E92 /* ParsingServiceResult.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ParsingServiceResult.swift; sourceTree = "<group>"; };
 		0DE38071E84A9951B95FEECBEA926D5C /* StoreKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StoreKit.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/StoreKit.framework; sourceTree = DEVELOPER_DIR; };
-		13B1107E2CBEA5AA00B1EDEB /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		13B1107E2CBEA5AA00B1EDEB /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = ../../../../Updates/Classes/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		14E1C599B374404271DB9A8272F78540 /* Updates.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Updates.release.xcconfig; sourceTree = "<group>"; };
 		14EEFBE1FE6A6345D0861D05329791A0 /* Pods-Updates_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-Updates_Tests.release.xcconfig"; sourceTree = "<group>"; };
 		1732DEDDE89162C49F1E2BA01EFD20D8 /* UpdatesUI.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UpdatesUI.swift; sourceTree = "<group>"; };
